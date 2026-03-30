@@ -1,4 +1,7 @@
-from sqlmodel import SQLModel, Field
+from sqlmodel import SQLModel, Field, create_engine
+
+# Engine pointing to SQLite database file inventory.db
+engine = create_engine("sqlite:///inventory.db", echo=True)
 
 
 class Inventory(SQLModel, table=True):

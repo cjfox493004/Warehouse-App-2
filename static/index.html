@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inventory Admin</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>Inventory Admin Interface</h1>
+      <p>Auto-loads live data from <code>/inventory</code>. CRUD actions are scaffolded for future endpoints.</p>
+    </header>
+
+    <section class="actions">
+      <button id="refreshBtn" type="button">Refresh Inventory</button>
+      <button id="createBtn" type="button" disabled>Create New (coming soon)</button>
+    </section>
+
+    <section id="message" class="message">Loading inventory...</section>
+
+    <div class="table-wrapper">
+      <table id="inventoryTable" aria-label="Inventory table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Product</th>
+            <th>Category</th>
+            <th>Quantity</th>
+            <th>Price</th>
+            <th>Supplier</th>
+            <th>Actions</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
